@@ -1,0 +1,182 @@
+[
+  {
+    "image": "https://i.ibb.co.com/70Z3zL8/taskflow.png",
+    "title": "TaskFlow Pro",
+    "companyName": "CodeWave Studios",
+    "id": 1,
+    "description": "TaskFlow Pro helps individuals and teams stay organized with advanced task tracking, reminders, and collaboration tools. It integrates seamlessly with calendars and communication apps, allowing users to manage projects efficiently and never miss deadlines, whether working remotely or in an office setting.",
+    "size": 45,
+    "reviews": 1320,
+    "ratingAvg": 4.6,
+    "downloads": 105000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 600 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/gZdvp60q/fitpulse.webp",
+    "title": "FitPulse Tracker",
+    "companyName": "CodeWave Studios",
+    "id": 2,
+    "description": "FitPulse Tracker is your personal fitness assistant that tracks workouts, heart rate, and calorie burn. It provides daily health insights, progress charts, and customized training plans to help users stay motivated and achieve fitness goals effectively, whether at the gym or home.",
+    "size": 52,
+    "reviews": 980,
+    "ratingAvg": 4.3,
+    "downloads": 88000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 380 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/B7WWqqJ/Photo-Art-Studio.png",
+    "title": "PhotoArt Studio",
+    "companyName": "CodeWave Studios",
+    "id": 3,
+    "description": "PhotoArt Studio uses AI to enhance photos instantly with smart filters, retouching, and background removal. Whether you are a professional designer or a casual user, the app simplifies photo editing and enables you to create visually stunning images in just a few taps.",
+    "size": 68,
+    "reviews": 2430,
+    "ratingAvg": 4.8,
+    "downloads": 220000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1610 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/JXGCMz5/studyhub.png",
+    "title": "StudyHub Notes",
+    "companyName": "CodeWave Studios",
+    "id": 4,
+    "description": "StudyHub Notes is built for students who want to organize study materials efficiently. It allows note-taking, voice recording, and synchronization across devices. Students can collaborate in real-time, share notes, and stay focused with reminders and progress tracking tools integrated within the platform.",
+    "size": 38,
+    "reviews": 760,
+    "ratingAvg": 4.4,
+    "downloads": 67000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 330 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/qMckkVSg/soundmix.jpg",
+    "title": "SoundMix DJ",
+    "companyName": "CodeWave Studios",
+    "id": 5,
+    "description": "SoundMix DJ is a professional-grade music mixing app that lets DJs create perfect blends and transitions. With beat sync, looping, and real-time effects, it offers a seamless platform for live performances, recording mixes, and experimenting with new sounds directly from a smartphone or tablet.",
+    "size": 85,
+    "reviews": 1580,
+    "ratingAvg": 4.7,
+    "downloads": 195000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 900 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/1t9wXJTT/financely.webp",
+    "title": "Financely Budget",
+    "companyName": "CodeWave Studios",
+    "id": 6,
+    "description": "Financely Budget is your personal finance manager that tracks expenses, creates budgets, and analyzes spending patterns. It helps users make better financial decisions with smart visualizations, reminders for bill payments, and insights to save more money every month with minimal effort.",
+    "size": 41,
+    "reviews": 1120,
+    "ratingAvg": 4.5,
+    "downloads": 94000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 45 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 530 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/F4LhRygR/chatloop.jpg",
+    "title": "ChatLoop Messenger",
+    "companyName": "CodeWave Studios",
+    "id": 7,
+    "description": "ChatLoop Messenger provides a fast and secure messaging experience with support for high-quality voice and video calls. It enables seamless group communication, file sharing, and emoji reactions, ensuring smooth connections while keeping privacy and data protection at the highest priority.",
+    "size": 58,
+    "reviews": 3120,
+    "ratingAvg": 4.6,
+    "downloads": 310000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1660 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Q3QDcyjX/learnx.png",
+    "title": "LearnX Courses",
+    "companyName": "CodeWave Studios",
+    "id": 8,
+    "description": "LearnX Courses makes learning easy with thousands of tech and creative tutorials. Users can track progress, earn certificates, and engage with experts. The app’s intuitive interface ensures a personalized educational journey with offline access and AI-based course recommendations for faster skill growth.",
+    "size": 62,
+    "reviews": 2110,
+    "ratingAvg": 4.7,
+    "downloads": 185000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1210 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Xx2rhhn8/mindzen.jpg",
+    "title": "MindZen Meditation",
+    "companyName": "CodeWave Studios",
+    "id": 9,
+    "description": "MindZen Meditation helps users achieve calm and focus through guided sessions, breathing exercises, and nature sounds. It includes daily challenges, mood tracking, and relaxation music, supporting mindfulness practice for beginners and advanced users looking to improve sleep and emotional wellness.",
+    "size": 49,
+    "reviews": 870,
+    "ratingAvg": 4.5,
+    "downloads": 80000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 430 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/6RrcV5h1/codeforge.png",
+    "title": "CodeForge IDE",
+    "companyName": "CodeWave Studios",
+    "id": 10,
+    "description": "CodeForge IDE is a lightweight code editor designed for developers who need speed, simplicity, and collaboration. It supports multiple programming languages, syntax highlighting, Git integration, and real-time code sharing, making it ideal for both learners and professional programmers working remotely.",
+    "size": 95,
+    "reviews": 1420,
+    "ratingAvg": 4.6,
+    "downloads": 210000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 220 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 660 }
+    ]
+  }
+]
