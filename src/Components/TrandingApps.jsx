@@ -3,7 +3,7 @@ import Card from './Card';
 import { Link } from 'react-router';
 const TrandingApps = ({trendingApps}) => {
 
-    console.log(trendingApps)
+    // console.log(trendingApps)
     
 
     return (

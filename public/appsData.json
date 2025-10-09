@@ -178,5 +178,186 @@
       { "name": "4 star", "count": 400 },
       { "name": "5 star", "count": 660 }
     ]
+  },
+  {
+    "image": "https://i.ibb.co.com/zHhQ3fJq/flowboard.png",
+    "title": "TravelGo Planner",
+    "companyName": "CodeWave Studios",
+    "id": 11,
+    "description": "TravelGo Planner simplifies your travel experience by helping you plan itineraries, book hotels, and discover attractions. It provides weather updates, expense tracking, and offline maps, making it the perfect travel companion for solo adventurers, families, and business travelers who love organized journeys.",
+    "size": 53,
+    "reviews": 960,
+    "ratingAvg": 4.3,
+    "downloads": 88000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 350 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/DHHWD7Df/securevault.png",
+    "title": "MusicWave Player",
+    "companyName": "CodeWave Studios",
+    "id": 12,
+    "description": "MusicWave Player delivers an exceptional music streaming experience with crystal-clear sound and personalized recommendations. It allows playlist creation, lyric syncing, and offline playback. The app’s minimal design ensures smooth navigation for music lovers who want both convenience and a premium listening experience.",
+    "size": 75,
+    "reviews": 2540,
+    "ratingAvg": 4.8,
+    "downloads": 340000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1600 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/qLRCNz4T/testbook.jpg",
+    "title": "QuickScan PDF",
+    "companyName": "CodeWave Studios",
+    "id": 13,
+    "description": "QuickScan PDF turns your smartphone into a portable scanner with one-tap document capture. It automatically crops, enhances, and converts files into searchable PDFs using OCR technology. Sync documents securely across devices and share them instantly through email or cloud platforms with ease.",
+    "size": 39,
+    "reviews": 870,
+    "ratingAvg": 4.4,
+    "downloads": 73000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 355 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/DHbGxN29/langbuddy.jpg",
+    "title": "Timely Scheduler",
+    "companyName": "CodeWave Studios",
+    "id": 14,
+    "description": "Timely Scheduler is designed to simplify your daily routine with smart reminders and automated meeting organization. It syncs across all your devices, integrates with popular calendar apps, and uses AI to suggest the best time slots for improved productivity and efficient time management.",
+    "size": 44,
+    "reviews": 780,
+    "ratingAvg": 4.5,
+    "downloads": 69000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 350 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/hJtS4F6k/weatherly.png",
+    "title": "Weatherly Pro",
+    "companyName": "CodeWave Studios",
+    "id": 15,
+    "description": "Weatherly Pro provides accurate real-time weather forecasts, radar visuals, and storm alerts. Users can view temperature trends, air quality, and humidity updates for any location. Its clean interface and smart widgets make staying informed about the weather simple and visually engaging every day.",
+    "size": 48,
+    "reviews": 1290,
+    "ratingAvg": 4.6,
+    "downloads": 120000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 610 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Y4K5JQbR/stockwise.png",
+    "title": "StockWise Tracker",
+    "companyName": "CodeWave Studios",
+    "id": 16,
+    "description": "StockWise Tracker empowers investors to monitor stock markets, analyze charts, and receive real-time alerts. It provides detailed portfolio insights, historical data comparisons, and AI-driven predictions, helping users make smart investment decisions and track financial growth with confidence and precision every day.",
+    "size": 51,
+    "reviews": 1030,
+    "ratingAvg": 4.4,
+    "downloads": 97000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 170 },
+      { "name": "4 star", "count": 320 },
+      { "name": "5 star", "count": 450 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/N6XTz07F/Timely-Scheduler.webp",
+    "title": "LangBuddy AI",
+    "companyName": "CodeWave Studios",
+    "id": 17,
+    "description": "LangBuddy AI makes learning new languages fun and interactive using conversational AI. It helps users practice pronunciation, vocabulary, and grammar with real-time feedback. The app offers multilingual support, daily challenges, and progress tracking to improve fluency naturally through speaking and listening exercises.",
+    "size": 59,
+    "reviews": 1190,
+    "ratingAvg": 4.7,
+    "downloads": 150000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 690 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/JRLhwq3X/quickscan.jpg",
+    "title": "TasteBook Recipes",
+    "companyName": "CodeWave Studios",
+    "id": 18,
+    "description": "TasteBook Recipes connects food lovers with thousands of global recipes and cooking tips. Users can upload their dishes, follow step-by-step guides, and create meal plans. It also features an AI chef assistant that suggests recipes based on ingredients already available at home.",
+    "size": 66,
+    "reviews": 1540,
+    "ratingAvg": 4.6,
+    "downloads": 210000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 450 },
+      { "name": "5 star", "count": 790 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/sdHPqKyc/musicwave.jpg",
+    "title": "SecureVault Password",
+    "companyName": "CodeWave Studios",
+    "id": 19,
+    "description": "SecureVault Password keeps all your login credentials safe with end-to-end encryption and biometric protection. It automatically generates strong passwords, syncs across devices, and provides dark web monitoring to alert you about potential data breaches before your information is compromised.",
+    "size": 37,
+    "reviews": 870,
+    "ratingAvg": 4.5,
+    "downloads": 76000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 405 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/zVDh3gVf/travelgo.webp",
+    "title": "FlowBoard Kanban",
+    "companyName": "CodeWave Studios",
+    "id": 20,
+    "description": "FlowBoard Kanban helps teams manage projects visually with drag-and-drop task organization. It supports progress tracking, file attachments, and team collaboration in real-time. Ideal for startups and agile developers, it ensures smoother workflows and greater productivity across distributed teams and organizations.",
+    "size": 56,
+    "reviews": 990,
+    "ratingAvg": 4.6,
+    "downloads": 87000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 470 }
+    ]
   }
 ]
+

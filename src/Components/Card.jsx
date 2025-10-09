@@ -4,7 +4,7 @@ const Card = ({app}) => {
      const {title, ratingAvg, downloads, image} = app;
 
     return (
-        <div>
+        <div className='transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl'>
             <div className='text-center bg-white rounded-lg shadow-lg'>
             <figure className='p-4 w-2/3 mx-auto'>
                 <img className='h-[166px]'
