@@ -1,10 +1,10 @@
 import React from 'react';
 
-const NotFound = ({setData, initialData}) => {
+const NotFound = ({setApps, initialData}) => {
     // const navigate = useNavigate();
 
     const handleNevigate = () => {
-        setData(initialData)
+        setApps(initialData)
     }
     return (
         <div className='w-[1440px] '>

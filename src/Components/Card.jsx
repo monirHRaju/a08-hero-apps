@@ -1,23 +1,27 @@
 import React from 'react';
 import { FaDownload, FaStar } from 'react-icons/fa';
+import { Link } from 'react-router';
+
 const Card = ({app}) => {
-     const {title, ratingAvg, downloads, image} = app;
+     const {id, title, ratingAvg, downloads, image} = app;
 
     return (
-        <div className='transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl'>
-            <div className='text-center bg-white rounded-lg shadow-lg'>
-            <figure className='p-4 w-2/3 mx-auto'>
-                <img className='h-[166px]'
-                src={image}
-                alt="Shoes" />
-            </figure>
-            <h3 className='text-[20px] font-medium text-[#001931] mt-3'>{title}</h3>
-            <div className='p-5 flex flex-col md:flex-row justify-between gap-2'>
-                <button className='btn btn-soft text-green-500'><FaDownload></FaDownload> {downloads/10000} M</button>
-                <button className='btn btn-soft bg-orange-100 text-orange-400'><FaStar></FaStar>{ratingAvg}</button>
+        <Link to={`/apps/${id}`}>
+            <div className='transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl'>
+                <div className='text-center bg-white rounded-lg shadow-lg'>
+                <figure className='p-4 w-2/3 mx-auto'>
+                    <img className='h-[166px]'
+                    src={image}
+                    alt="Shoes" />
+                </figure>
+                <h3 className='text-[20px] font-medium text-[#001931] mt-3'>{title}</h3>
+                <div className='p-5 flex flex-col md:flex-row justify-between gap-2'>
+                    <button className='btn btn-soft text-green-500'><FaDownload></FaDownload> {downloads/10000} M</button>
+                    <button className='btn btn-soft bg-orange-100 text-orange-400'><FaStar></FaStar>{ratingAvg}</button>
+                </div>
             </div>
-        </div>
-        </div>
+            </div>
+        </Link>
     );
 };
 
