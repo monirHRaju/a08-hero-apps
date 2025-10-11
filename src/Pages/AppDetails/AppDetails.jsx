@@ -3,7 +3,7 @@ import iconDownload from '../../assets/icon-downloads.png'
 import iconRating from '../../assets/icon-ratings.png'
 import iconReview from '../../assets/icon-review.png'
 import { useLoaderData, useParams } from 'react-router';
-import { addToLS } from '../../Utility/LocalStorageData';
+import { addToLS, getFromLS } from '../../Utility/LocalStorageData';
 import { ToastContainer, toast } from 'react-toastify';
 import { LiaEqualsSolid } from 'react-icons/lia';
 
@@ -13,9 +13,9 @@ const AppDetails = () => {
     const apps = useLoaderData()
     const currentApp = apps.find(app => app.id === appId)
 
-    const {image, title, companyName, description, size, reviews, ratingAvg, downloads, ratings} = currentApp;
+    const {image, title, companyName, description, size, reviews, ratingAvg, downloads} = currentApp;
 
-    // console.log(id, image, title, companyName, description, size, reviews, ratingAvg, downloads, ratings);
+  
     const handleInstall = (id) => {
         const message = addToLS(id)
     
@@ -27,12 +27,15 @@ const AppDetails = () => {
             }
     }
 
+    const getLsData =  getFromLS()
+    const idFromLS = getLsData.find(lsAppId => lsAppId === id)
+    // console.log(idFromLS)
     return (
         <div>
-            <div className='flex py-[80px] gap-16'>
+            <div className='flex py-[80px] gap-16 ml-20'>
                 <div>
                    <figure className='w-[350px] p-3'>
-                         <img src={image} className='h-[350px]' alt="" />
+                    <img src={image} className='h-[350px]' alt="" />
                    </figure>
                 </div>
                 <div>
@@ -54,14 +57,20 @@ const AppDetails = () => {
                         <div className='p-2'>
                             <img src={iconReview} className='w-10' alt="" />
                             <p className='text-gray-400 my-4'>Total Reviews</p>
-                            <h1 className='font-extrabold text-4xl'>54K</h1>
+                            <h1 className='font-extrabold text-4xl'>{reviews/1000}K</h1>
                         </div>
                         
                         
                     </div>
-                    <button className='btn btn-success text-white' onClick={() => handleInstall(id)}>
+                    <button className={idFromLS == id ? 'btn btn-disabled' : 'btn btn-success text-white'} onClick={() => handleInstall(id)}>
                         
-                        Install [{size} MB]
+                        
+                          {
+                            idFromLS == id ? "Installed" : `Install ${size} MB`  
+                          }
+
+
+                        
                         
                         
                         

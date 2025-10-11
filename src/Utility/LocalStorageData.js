@@ -27,4 +27,19 @@ const addToLS = (id) => {
     }
 }
 
-export {getFromLS, addToLS}
+const removeFromLS = (id) => {
+    const installedAppData = getFromLS();
+
+    if(installedAppData.includes(id)){
+        installedAppData.pop(id)
+        const data = JSON.stringify(installedAppData);
+
+        localStorage.setItem('installedApp', data)
+
+       return 'uninstalled'
+    } 
+}
+
+
+
+export {getFromLS, addToLS, removeFromLS}

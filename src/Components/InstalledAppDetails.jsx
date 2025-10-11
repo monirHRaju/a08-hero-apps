@@ -1,10 +1,25 @@
 import React from 'react';
 import iconDownload from '../assets/icon-downloads.png'
 import iconRating from '../assets/icon-ratings.png'
+import { removeFromLS } from '../Utility/LocalStorageData';
+import { toast } from 'react-toastify';
 
 const InstalledAppDetails = ({installedApp}) => {
 
-    const {image, title, downloads, ratingAvg, size} = installedApp
+    const {id, image, title, downloads, ratingAvg, size} = installedApp
+    
+    const handleUnInstall = (id) => {
+        const message = removeFromLS(id)
+    
+            if(message == 'uninstalled'){
+                toast(`${title} Uninstalled Successfully!`);
+            } else if (message == 'failed'){
+
+                toast(`${title} Already Installed!`);
+            }
+    }
+    
+    
     return (
          <div className='flex justify-between items-center gap-5 bg-white rounded-lg p-4 mb-5'>
                    <div className='flex items-center gap-5'>
@@ -23,13 +38,13 @@ const InstalledAppDetails = ({installedApp}) => {
                                 <img src={iconRating} className='w-3' alt="" />
                                 <p className='text-gray-400 my-4'>{ratingAvg}</p>
                             </div>
-                            <p className='text-gray-400'>258 MB</p>
+                            <p className='text-gray-400'>{size} MB</p>
                         </div>
 
                     </div>
                    </div>
                     <div>
-                        <button className='btn btn-success text-white'>Uninstall</button>
+                        <button className='btn btn-success text-white' onClick={() => handleUnInstall(id)}>Uninstall</button>
                     </div>
 
                 </div>

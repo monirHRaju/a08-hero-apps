@@ -1,16 +1,25 @@
-# React + Vite
+# Short Description
+- Hero.io is an innovative app development company that specializes in creating high-performance, user-friendly mobile and web applications. We combine creativity, cutting-edge technology, and strategic thinking to build digital products that help businesses grow and users engage. From concept to launch, Hero.io turns ideas into powerful, scalable solutions.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Technology Used:
 
-Currently, two official plugins are available:
+React.js:
+The core JavaScript library for building fast and interactive user interfaces using reusable components. It handles dynamic data updates efficiently through its virtual DOM.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Tailwind CSS:
+A utility-first CSS framework that allows developers to rapidly design responsive and modern layouts directly in the markup using pre-defined utility classes.
 
-## React Compiler
+DaisyUI:
+A Tailwind CSS plugin that provides ready-to-use, customizable UI components (like buttons, cards, modals, etc.), making the design process faster and more consistent.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Vite (or CRA):
+Used as a build tool and development server for fast hot reloading and optimized production builds.
 
-## Expanding the ESLint configuration
+React Router:
+Enables client-side routing to create a smooth, single-page application (SPA) experience.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Axios / Fetch API:
+Handles API requests and manages data fetching from backends or external services.
+
+JavaScript / TypeScript:
+Provides the logic and interactivity layer, with TypeScript optionally adding strong type safety for better scalability.

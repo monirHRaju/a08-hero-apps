@@ -55,7 +55,7 @@ const Installation = () => {
                 
 
             {
-                installed.map(installedApp => <InstalledAppDetails installedApp={installedApp}></InstalledAppDetails>)
+                installed.map(installedApp => <InstalledAppDetails key={installedApp.id} installedApp={installedApp}></InstalledAppDetails>)
             }
 
                
