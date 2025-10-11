@@ -7,7 +7,7 @@ import InstalledAppDetails from '../../Components/InstalledAppDetails';
 const Installation = () => {
 
     const [installed, setInstalled] = useState([])
-    // const [sort, setSort] = useState("")
+    const [sort, setSort] = useState("")
 
     const data = useLoaderData()
 
@@ -19,8 +19,21 @@ const Installation = () => {
         setInstalled(myInstalledAppList)
     }, [])
 
-    // console.log(installed);
-    
+
+    const handleSort =(type) => {
+        setSort(type)
+
+        if(type === "download") {
+            const sortedByDownload = [...installed].sort((a,b) => b.downloads-a.downloads)
+            setInstalled(sortedByDownload)
+        }
+
+        if(type === "rating"){
+            const sortedByRating = [...installed].sort((a,b)=> b.ratingAvg - a.ratingAvg)
+
+            setInstalled(sortedByRating)
+        }
+    }
 
     return (
          <div className='md:max-w-[1440px] mx-auto text-center my-[80px] p-3 lg:p-0'>
@@ -30,10 +43,10 @@ const Installation = () => {
                 <h2 className='text-2xl font-semibold text-[#001931]'>({installed.length}) Apps Found</h2>
                 
                 <div className="dropdown dropdown-bottom dropdown-center">
-                    <div tabIndex={0} role="button" className="btn m-1">Sort</div>
+                    <div tabIndex={0} role="button" className="btn m-1">Sort by {sort? sort : ''}</div>
                     <ul tabIndex="-1" className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
-                        <li><a>Sort By Size</a></li>
-                        <li><a>Sort By Name</a></li>
+                        <li><a onClick={()=> handleSort("download")}>Sort by download</a></li>
+                        <li><a onClick={()=> handleSort("rating")}>Sort by rating</a></li>
                     </ul>
                     </div>
                     
