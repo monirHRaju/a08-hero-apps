@@ -39,13 +39,16 @@ const AppDetails = () => {
                    </figure>
                 </div>
                 <div>
+                    
+                    <title>Hero Apps A08 | {title} </title>
+                    
                     <h2 className='text-3xl font-bold'>{title}</h2>
                     <p className='text-gray-400 my-4'>Developed by: <span className='bg-gradient-to-b from-[#632EE3] to-[#9F62F2] text-white '>{companyName}</span></p>
                     <div className='flex gap-2 flex-start py-6 border-t-2 border-gray-300'>
                         <div className='p-2'>
                             <img src={iconDownload} className='w-10' alt="" />
                             <p className='text-gray-400 my-4'>Downloads</p>
-                            <h1 className='font-extrabold text-4xl'>{downloads/10000}M</h1>
+                            <h1 className='font-extrabold text-4xl'>{downloads/10000}M</h1>              
                         </div>
                         
                         <div className='p-2'>

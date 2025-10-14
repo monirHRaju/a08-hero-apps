@@ -51,6 +51,7 @@ const Apps = () => {
                 </label>
                 
             </div>
+            <title>Hero Apps A08 | All Apps</title>
             <div className='cards grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 lg:max-w-[1440px] mx-auto gap-4 my-10'>
 
                 {

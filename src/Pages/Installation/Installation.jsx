@@ -37,6 +37,7 @@ const Installation = () => {
 
     return (
          <div className='md:max-w-[1440px] mx-auto text-center my-[80px] p-3 lg:p-0'>
+            <title>Hero Apps A08 | Installation </title>
             <h1 className='text-5xl font-bold text-[#272829]'>Your Installed Apps</h1>
             <p className='text-[#627382] mt-4'>Explore All Trending Apps on the Market developed by us </p>
             <div className='text-left flex justify-between mt-12'>
